@@ -1,3 +1,31 @@
 import { Routes } from '@angular/router';
+import { Home } from './features/home/home';
+import { Login } from './features/login/login';
+import { authGuard } from './core/guards/auth-guard';
+import { Forbidden } from './features/forbidden/forbidden';
+import { Regions } from './features/regions/regions';
+import { Error404 } from './features/error404/error404';
 
-export const routes: Routes = [];
+export const routes: Routes = [
+    {
+        path: '',
+        component: Home,
+    },
+    {
+        path: 'login',
+        component: Login,
+    },
+    {
+        path: 'regions',
+        component: Regions,
+        canActivate: [authGuard], // Protege la ruta con el guardia de autenticación
+    },
+    {
+        path: 'forbidden',
+        component: Forbidden, // 403
+    },
+    {
+        path: '**',
+        component: Error404,  // 404
+    }
+];

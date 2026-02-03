@@ -1,0 +1,274 @@
+/* Contenedor principal */
+.regions-container {
+    width: 95%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Título */
+.regions-container h2 {
+    margin: 0 0 30px 0;
+    font-size: 2rem;
+    font-weight: 600;
+    color: #2c3e50;
+    text-align: left;
+    letter-spacing: -0.5px;
+}
+
+/* Tabla Material */
+table {
+    width: 100%;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.mat-elevation-z8 {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06) !important;
+    border: 1px solid #e8e8e8;
+}
+
+/* Encabezados de tabla */
+th.mat-header-cell {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white !important;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 16px 24px !important;
+    border: none !important;
+}
+
+/* Celdas de tabla */
+td.mat-cell {
+    padding: 14px 24px !important;
+    color: #495057;
+    font-size: 0.95rem;
+    border-bottom: 1px solid #f0f0f0 !important;
+}
+
+/* Filas hover */
+tr.mat-row:hover {
+    background-color: #f8f9fa !important;
+    transition: background-color 0.2s ease;
+}
+
+/* Filas alternadas */
+tr.mat-row:nth-child(even) {
+    background-color: #fafbfc;
+}
+
+/* Paginador */
+mat-paginator {
+    margin-top: 20px;
+    background: transparent !important;
+    border-radius: 8px;
+    padding: 10px 0;
+}
+
+::ng-deep .mat-mdc-paginator {
+    background: transparent !important;
+}
+
+::ng-deep .mat-mdc-paginator-container {
+    justify-content: center;
+    padding: 12px 16px;
+}
+
+::ng-deep .mat-mdc-paginator-page-size-label,
+::ng-deep .mat-mdc-paginator-range-label {
+    color: #6c757d;
+    font-size: 0.9rem;
+    margin: 0 8px;
+}
+
+::ng-deep .mat-mdc-icon-button {
+    color: #667eea !important;
+    transition: all 0.3s ease;
+}
+
+::ng-deep .mat-mdc-icon-button:hover:not(:disabled) {
+    background-color: rgba(102, 126, 234, 0.1) !important;
+    transform: scale(1.1);
+}
+
+::ng-deep .mat-mdc-icon-button:disabled {
+    color: #ccc !important;
+}
+
+/* Select de tamaño de página */
+::ng-deep .mat-mdc-paginator-page-size-select {
+    margin: 0 8px;
+    min-width: 56px;
+    border-radius: 8px !important;
+}
+
+::ng-deep .mat-mdc-paginator-page-size .mat-mdc-form-field {
+    font-size: 0.9rem !important;
+    border-radius: 8px !important;
+}
+
+::ng-deep .mat-mdc-paginator-page-size .mat-mdc-text-field-wrapper {
+    background: #f8f9fa !important;
+    border-radius: 8px !important;
+    padding: 4px 12px !important;
+    border: 1px solid #e8e8e8 !important;
+}
+
+::ng-deep .mat-mdc-paginator-page-size .mdc-text-field {
+    border-radius: 8px !important;
+}
+
+::ng-deep .mat-mdc-paginator-page-size .mat-mdc-select {
+    color: #495057 !important;
+    font-weight: 500 !important;
+}
+
+::ng-deep .mat-mdc-paginator-page-size .mat-mdc-select-value {
+    color: #667eea !important;
+    font-weight: 600 !important;
+}
+
+::ng-deep .mat-mdc-paginator-page-size .mat-mdc-select-arrow {
+    color: #667eea !important;
+}
+
+::ng-deep .mat-mdc-paginator-page-size .mat-mdc-form-field-underline {
+    display: none !important;
+}
+
+::ng-deep .mat-mdc-paginator-page-size .mdc-text-field--filled {
+    background-color: transparent !important;
+}
+
+::ng-deep .mat-mdc-paginator-page-size .mat-mdc-form-field-focus-overlay {
+    display: none !important;
+}
+
+::ng-deep .mat-mdc-paginator-page-size .mdc-text-field--filled:not(.mdc-text-field--disabled) {
+    background-color: transparent !important;
+}
+
+/* Panel de opciones del select */
+::ng-deep .mat-mdc-select-panel {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12) !important;
+    margin-top: 8px;
+    border: 1px solid #e8e8e8;
+}
+
+::ng-deep .mat-mdc-option {
+    padding: 12px 16px !important;
+    font-size: 0.9rem;
+    color: #495057;
+    transition: all 0.2s ease;
+}
+
+::ng-deep .mat-mdc-option:hover {
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%) !important;
+}
+
+::ng-deep .mat-mdc-option.mat-mdc-option-active {
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.15) 0%, rgba(118, 75, 162, 0.15) 100%) !important;
+}
+
+::ng-deep .mat-mdc-option.mdc-list-item--selected {
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.2) 0%, rgba(118, 75, 162, 0.2) 100%) !important;
+    color: #667eea;
+    font-weight: 600;
+}
+
+::ng-deep .mat-mdc-option .mdc-list-item__primary-text {
+    color: inherit;
+}
+
+/* Navegación de páginas (botones de primera, última, etc.) */
+::ng-deep .mat-mdc-paginator-navigation-first,
+::ng-deep .mat-mdc-paginator-navigation-previous,
+::ng-deep .mat-mdc-paginator-navigation-next,
+::ng-deep .mat-mdc-paginator-navigation-last {
+    border-radius: 6px;
+    margin: 0 4px;
+}
+
+::ng-deep .mat-mdc-paginator-icon {
+    fill: currentColor;
+}
+
+/* Botones de ordenación */
+::ng-deep .mat-sort-header-arrow {
+    color: rgba(255, 255, 255, 0.8) !important;
+}
+
+::ng-deep .mat-sort-header-button {
+    color: white !important;
+}
+
+/* Mensaje de error */
+.error-message {
+    margin-top: 20px;
+    padding: 16px;
+    background: #fff5f5;
+    color: #c53030;
+    border-left: 4px solid #fc8181;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    text-align: left;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .regions-container {
+        width: 98%;
+        padding: 20px 15px;
+        margin: 20px auto;
+    }
+
+    .regions-container h2 {
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+    }
+
+    th.mat-header-cell,
+    td.mat-cell {
+        padding: 10px 12px !important;
+        font-size: 0.85rem;
+    }
+
+    ::ng-deep .mat-mdc-paginator-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+}
+
+/* Animación suave */
+table,
+mat-paginator {
+    animation: fadeIn 0.4s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mensaje de error */
+.error-message {
+    margin-top: 20px;
+    color: #d32f2f;
+    font-size: 1rem;
+}
